@@ -9,8 +9,8 @@ int main(int argv, const char** argv) {
 void fizzBuzz(int c) {
 	for(int i = 0; i <= c; i++) {
 		if(i % 15 == 0) print("fizzbuzz\n");
-		else if(i % 5 == 0) print("buzz");
-		else if(i % 3 == 0) print("fizz");
+		else if(i % 5 == 0) print("buzz\n");
+		else if(i % 3 == 0) print("fizz\n");
 	}
 }
 
