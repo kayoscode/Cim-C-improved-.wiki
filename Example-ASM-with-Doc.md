@@ -1,5 +1,5 @@
 Comments are not currently supported, but this is code to reverse a string in the assembly language: <br>
-`
+<code>
 .text 
     jmp start
 
@@ -46,4 +46,4 @@ Comments are not currently supported, but this is code to reverse a string in th
     jne popStr
 
     jmp ra
-`
+</code>
