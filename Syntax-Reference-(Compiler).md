@@ -22,4 +22,6 @@ I am removing the needs to include semicolons at the end of class and struct def
 ## Struct and class pointer access:
 The dot operator will work for both pointer types and value types. There isn't a good reason to use '->' when its a pointer. Yes, it makes the code more explicit, but I think the readability tradeoff is preferred.
 
+## Doing away with the standard preprocessor. I will replace this with a more secure macro system that I'll think of later.
+
 ## More will be updated in time
