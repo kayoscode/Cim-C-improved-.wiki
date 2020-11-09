@@ -8,7 +8,7 @@
 
 # Syntax: <br>
 Most of the syntax is identical to C as of now, so that is usually a good place to start. There are, however some differences. <br>
-#Typedefs: 
+# Typedefs: 
 In C, typedefs are written with the type you're setting it to first and the identifier second. In Cim, the order is switched, so instead of 
 <code>typedef int uint32</code> its <code>typedef uint32 int</code> <br>
 I thought this order made more sense because it reminds me of an evaluation of <code>uint32 = int</code> <br>
