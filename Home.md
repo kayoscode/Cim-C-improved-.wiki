@@ -1,6 +1,6 @@
 Welcome to the Cim-C-improved wiki!
 <ol>
-<li>Installation</li>
+<li>[Installation](https://github.com/lunatic-programmer/Cim-C-improved-/wiki/Installation)</li>
 <li>Asm documentation</li>
 <li>Syntax documentation</li>
 <li>Semantics documentation</li>
